@@ -286,7 +286,7 @@
     set text(fill: blue.darken(val))
     key
   })
-  abbr.list()
+  abbr.list(title: LIST_OF_ABBREVIATIONS.at(language))
 
 
   // Figures
